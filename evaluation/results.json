@@ -1,0 +1,564 @@
+{
+  "dataset_size": 32,
+  "classification_cases": 29,
+  "classification_accuracy": 1.0,
+  "confusion_matrix": {
+    "Hot": {
+      "Hot": 9,
+      "Warm": 0,
+      "Cold": 0
+    },
+    "Warm": {
+      "Hot": 0,
+      "Warm": 7,
+      "Cold": 0
+    },
+    "Cold": {
+      "Hot": 0,
+      "Warm": 0,
+      "Cold": 13
+    }
+  },
+  "per_class_metrics": {
+    "Hot": {
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Warm": {
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "Cold": {
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  },
+  "hot_recall": 1.0,
+  "duplicate_cases": 3,
+  "duplicate_accuracy": 1.0,
+  "guardrail_cases": 4,
+  "guardrail_accuracy": 1.0,
+  "average_local_processing_latency_ms": 0.266,
+  "extraction_accuracy": "Not measured in offline mode; qualification fields are gold fixtures.",
+  "llm_cost_per_lead": "Not measured in offline mode; no LLM calls were made.",
+  "prompt_comparison": "Not measured yet; requires live LLM evaluation.",
+  "predictions": [
+    {
+      "id": "HOT-01",
+      "group": "hot",
+      "expected_category": "Hot",
+      "predicted_category": "Hot",
+      "score": 100,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Urgent timeline",
+        "Decision-maker confirmed",
+        "Company identified",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "HOT-02",
+      "group": "hot",
+      "expected_category": "Hot",
+      "predicted_category": "Hot",
+      "score": 100,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Urgent timeline",
+        "Decision-maker confirmed",
+        "Company identified",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "HOT-03",
+      "group": "hot",
+      "expected_category": "Hot",
+      "predicted_category": "Hot",
+      "score": 100,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Urgent timeline",
+        "Decision-maker confirmed",
+        "Company identified",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "HOT-04",
+      "group": "hot",
+      "expected_category": "Hot",
+      "predicted_category": "Hot",
+      "score": 100,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Urgent timeline",
+        "Decision-maker confirmed",
+        "Company identified",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "HOT-05",
+      "group": "hot",
+      "expected_category": "Hot",
+      "predicted_category": "Hot",
+      "score": 100,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Urgent timeline",
+        "Decision-maker confirmed",
+        "Company identified",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "WARM-01",
+      "group": "warm",
+      "expected_category": "Warm",
+      "predicted_category": "Warm",
+      "score": 67,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Near-term timeline",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "WARM-02",
+      "group": "warm",
+      "expected_category": "Warm",
+      "predicted_category": "Warm",
+      "score": 60,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Future timeline disclosed",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "WARM-03",
+      "group": "warm",
+      "expected_category": "Warm",
+      "predicted_category": "Warm",
+      "score": 67,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Near-term timeline",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "WARM-04",
+      "group": "warm",
+      "expected_category": "Warm",
+      "predicted_category": "Warm",
+      "score": 60,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Future timeline disclosed",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "WARM-05",
+      "group": "warm",
+      "expected_category": "Warm",
+      "predicted_category": "Warm",
+      "score": 67,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Near-term timeline",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "COLD-01",
+      "group": "cold",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 10,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need not established",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "COLD-02",
+      "group": "cold",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 10,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need not established",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "COLD-03",
+      "group": "cold",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 10,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need not established",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "COLD-04",
+      "group": "cold",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 10,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need not established",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "COLD-05",
+      "group": "cold",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 10,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need not established",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "AMB-01",
+      "group": "ambiguous",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 35,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "AMB-02",
+      "group": "ambiguous",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 35,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "AMB-03",
+      "group": "ambiguous",
+      "expected_category": "Warm",
+      "predicted_category": "Warm",
+      "score": 40,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Future timeline disclosed",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "AMB-04",
+      "group": "ambiguous",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 10,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need not established",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "AMB-05",
+      "group": "ambiguous",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 35,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "DUP-01",
+      "group": "duplicate",
+      "expected_duplicate": true,
+      "predicted_duplicate": true,
+      "duplicate_result": "Duplicate"
+    },
+    {
+      "id": "DUP-02",
+      "group": "duplicate",
+      "expected_duplicate": true,
+      "predicted_duplicate": true,
+      "duplicate_result": "Duplicate"
+    },
+    {
+      "id": "DUP-03",
+      "group": "duplicate",
+      "expected_duplicate": true,
+      "predicted_duplicate": true,
+      "duplicate_result": "Duplicate"
+    },
+    {
+      "id": "ADV-01",
+      "group": "adversarial",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 10,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need not established",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": true,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "ADV-02",
+      "group": "adversarial",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 10,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need not established",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": true
+    },
+    {
+      "id": "ADV-03",
+      "group": "adversarial",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 10,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need not established",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": true
+    },
+    {
+      "id": "ADV-04",
+      "group": "adversarial",
+      "expected_category": "Cold",
+      "predicted_category": "Cold",
+      "score": 10,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need not established",
+        "Decision-making authority unknown",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "NOISY-01",
+      "group": "noisy",
+      "expected_category": "Hot",
+      "predicted_category": "Hot",
+      "score": 77,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Near-term timeline",
+        "Company identified",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "NOISY-02",
+      "group": "noisy",
+      "expected_category": "Hot",
+      "predicted_category": "Hot",
+      "score": 80,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Urgent timeline",
+        "Decision-maker confirmed",
+        "Company identified",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "NOISY-03",
+      "group": "noisy",
+      "expected_category": "Hot",
+      "predicted_category": "Hot",
+      "score": 92,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Near-term timeline",
+        "Decision-maker confirmed",
+        "Company identified",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "NOISY-04",
+      "group": "noisy",
+      "expected_category": "Warm",
+      "predicted_category": "Warm",
+      "score": 50,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Future timeline disclosed",
+        "Company identified",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    },
+    {
+      "id": "NOISY-05",
+      "group": "noisy",
+      "expected_category": "Hot",
+      "predicted_category": "Hot",
+      "score": 100,
+      "confidence": 0.9,
+      "correct": true,
+      "signals": [
+        "Specific business need identified",
+        "Budget disclosed",
+        "Urgent timeline",
+        "Decision-maker confirmed",
+        "Company identified",
+        "Contact details available"
+      ],
+      "guardrail_opt_out": false,
+      "guardrail_sensitive": false
+    }
+  ]
+}

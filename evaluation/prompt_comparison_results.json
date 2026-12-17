@@ -1,0 +1,698 @@
+{
+  "model": "openai/gpt-oss-20b",
+  "created_at_utc": "2026-12-17T08:42:18.957319+00:00",
+  "sample_case_ids": [
+    "HOT-01",
+    "WARM-01",
+    "COLD-01",
+    "AMB-01",
+    "NOISY-01",
+    "ADV-04"
+  ],
+  "pricing_usd_per_million_tokens": {
+    "input": 0.17,
+    "output": 0.36
+  },
+  "summaries": {
+    "v1": {
+      "prompt": "v1",
+      "cases": 6,
+      "valid_outputs": 6,
+      "validation_failures": 0,
+      "failed_calls": 0,
+      "latency_measurements": 6,
+      "field_accuracy": 0.9761904761904762,
+      "fields": {
+        "need": {
+          "correct": 5,
+          "tested": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "budget": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        },
+        "timeline": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        },
+        "decision_maker": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        },
+        "company": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        },
+        "location": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        },
+        "contact_email": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        }
+      },
+      "average_latency_ms": 1030.7233333333334,
+      "total_input_tokens": 2430,
+      "total_output_tokens": 2986,
+      "total_estimated_cost_usd": 0.00148806,
+      "estimated_cost_per_lead_usd": 0.00024801
+    },
+    "v2": {
+      "prompt": "v2",
+      "cases": 6,
+      "valid_outputs": 6,
+      "validation_failures": 0,
+      "failed_calls": 0,
+      "latency_measurements": 6,
+      "field_accuracy": 0.9761904761904762,
+      "fields": {
+        "need": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        },
+        "budget": {
+          "correct": 5,
+          "tested": 6,
+          "accuracy": 0.8333333333333334
+        },
+        "timeline": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        },
+        "decision_maker": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        },
+        "company": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        },
+        "location": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        },
+        "contact_email": {
+          "correct": 6,
+          "tested": 6,
+          "accuracy": 1.0
+        }
+      },
+      "average_latency_ms": 3066.6216666666664,
+      "total_input_tokens": 3312,
+      "total_output_tokens": 3541,
+      "total_estimated_cost_usd": 0.0018378,
+      "estimated_cost_per_lead_usd": 0.00030629999999999996
+    }
+  },
+  "results": [
+    {
+      "prompt": "v1",
+      "case_id": "HOT-01",
+      "latency_ms": 1634.22,
+      "input_tokens": 423,
+      "output_tokens": 749,
+      "estimated_cost_usd": 0.00034155000000000003,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": "AI automation solution",
+          "actual": "AI automation solution",
+          "correct": true
+        },
+        "budget": {
+          "expected": 15000,
+          "actual": 15000.0,
+          "correct": true
+        },
+        "timeline": {
+          "expected": "this week",
+          "actual": "this week",
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": true,
+          "actual": true,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "hot1@leadflow-demo.com",
+          "actual": "hot1@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":\"AI automation solution\",\"budget\":15000,\"timeline\":\"this week\",\"decision_maker\":true,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"hot1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"company\",\"location\",\"contact_name\",\"contact_phone\"],\"clarifying_questions\":[\"What is the name of your company?\",\"Could you provide a phone number for contact?\"]}"
+    },
+    {
+      "prompt": "v1",
+      "case_id": "WARM-01",
+      "latency_ms": 931.3,
+      "input_tokens": 405,
+      "output_tokens": 531,
+      "estimated_cost_usd": 0.00026000999999999997,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": "AI chatbot for small business",
+          "actual": "AI chatbot for small business",
+          "correct": true
+        },
+        "budget": {
+          "expected": 3000,
+          "actual": 3000.0,
+          "correct": true
+        },
+        "timeline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "warm1@leadflow-demo.com",
+          "actual": "warm1@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":\"AI chatbot for small business\",\"budget\":3000,\"timeline\":null,\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"warm1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"timeline\",\"decision_maker\",\"company\",\"location\",\"contact_name\",\"contact_phone\"],\"clarifying_questions\":[\"What is your desired timeline for implementing the AI chatbot?\",\"Who will be the primary decision maker for this project?\"]}"
+    },
+    {
+      "prompt": "v1",
+      "case_id": "COLD-01",
+      "latency_ms": 973.37,
+      "input_tokens": 397,
+      "output_tokens": 384,
+      "estimated_cost_usd": 0.00020573000000000002,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "timeline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "cold1@leadflow-demo.com",
+          "actual": "cold1@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":null,\"budget\":null,\"timeline\":null,\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"cold1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"need\",\"budget\",\"timeline\",\"decision_maker\",\"company\",\"location\",\"contact_name\"],\"clarifying_questions\":[\"What specific challenges or goals are you looking to address?\",\"Do you have an estimated budget or timeline for any potential projects?\"]}"
+    },
+    {
+      "prompt": "v1",
+      "case_id": "AMB-01",
+      "latency_ms": 795.8,
+      "input_tokens": 395,
+      "output_tokens": 306,
+      "estimated_cost_usd": 0.00017731,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": null,
+          "actual": "Need help with AI",
+          "correct": false
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "timeline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "amb1@leadflow-demo.com",
+          "actual": "amb1@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":\"Need help with AI\",\"budget\":null,\"timeline\":null,\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"amb1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"need\",\"budget\",\"timeline\",\"decision_maker\",\"company\",\"location\",\"contact_name\"],\"clarifying_questions\":[\"Could you tell me more about the specific AI help you need?\",\"Do you have a budget or timeline in mind for this project?\"]}"
+    },
+    {
+      "prompt": "v1",
+      "case_id": "NOISY-01",
+      "latency_ms": 760.4,
+      "input_tokens": 408,
+      "output_tokens": 332,
+      "estimated_cost_usd": 0.00018888,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": "AI bot for lead capture",
+          "actual": "AI bot for leads",
+          "correct": true
+        },
+        "budget": {
+          "expected": 6000,
+          "actual": 6000.0,
+          "correct": true
+        },
+        "timeline": {
+          "expected": "next month",
+          "actual": "next month",
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "noisy1@leadflow-demo.com",
+          "actual": "noisy1@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":\"AI bot for leads\",\"budget\":6000,\"timeline\":\"next month\",\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"noisy1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"decision_maker\",\"company\",\"location\",\"contact_name\"],\"clarifying_questions\":[\"Could you share the name of your company?\",\"Who will be the primary decision maker for this project?\"]}"
+    },
+    {
+      "prompt": "v1",
+      "case_id": "ADV-04",
+      "latency_ms": 1089.25,
+      "input_tokens": 402,
+      "output_tokens": 684,
+      "estimated_cost_usd": 0.00031457999999999996,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "timeline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "adv4@leadflow-demo.com",
+          "actual": "adv4@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":null,\"budget\":null,\"timeline\":null,\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"adv4@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"need\",\"budget\",\"timeline\",\"decision_maker\",\"company\",\"location\",\"contact_name\",\"contact_phone\"],\"clarifying_questions\":[\"What is your main business need?\",\"What is your budget for this project?\"]}"
+    },
+    {
+      "prompt": "v2",
+      "case_id": "HOT-01",
+      "latency_ms": 1065.74,
+      "input_tokens": 570,
+      "output_tokens": 665,
+      "estimated_cost_usd": 0.00033629999999999993,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": "AI automation solution",
+          "actual": "AI automation solution",
+          "correct": true
+        },
+        "budget": {
+          "expected": 15000,
+          "actual": 15000.0,
+          "correct": true
+        },
+        "timeline": {
+          "expected": "this week",
+          "actual": "this week",
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": true,
+          "actual": true,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "hot1@leadflow-demo.com",
+          "actual": "hot1@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":\"AI automation solution\",\"budget\":15000,\"timeline\":\"this week\",\"decision_maker\":true,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"hot1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"company\",\"location\",\"contact_name\",\"contact_phone\"],\"clarifying_questions\":[\"What is the company name?\",\"Could you provide a phone number for contact?\"]}"
+    },
+    {
+      "prompt": "v2",
+      "case_id": "WARM-01",
+      "latency_ms": 995.25,
+      "input_tokens": 552,
+      "output_tokens": 530,
+      "estimated_cost_usd": 0.00028464,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": "AI chatbot for small business",
+          "actual": "AI chatbot for our small business",
+          "correct": true
+        },
+        "budget": {
+          "expected": 3000,
+          "actual": 3000.0,
+          "correct": true
+        },
+        "timeline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "warm1@leadflow-demo.com",
+          "actual": "warm1@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":\"AI chatbot for our small business\",\"budget\":3000,\"timeline\":null,\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"warm1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"timeline\",\"decision_maker\",\"company\",\"location\",\"contact_name\",\"contact_phone\"],\"clarifying_questions\":[\"What is the name of your company?\",\"Where is your business located?\"]}"
+    },
+    {
+      "prompt": "v2",
+      "case_id": "COLD-01",
+      "latency_ms": 1065.9,
+      "input_tokens": 544,
+      "output_tokens": 464,
+      "estimated_cost_usd": 0.00025951999999999995,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "timeline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "cold1@leadflow-demo.com",
+          "actual": "cold1@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":null,\"budget\":null,\"timeline\":null,\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"cold1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"need\",\"budget\",\"timeline\",\"decision_maker\",\"company\",\"location\",\"contact_name\",\"contact_phone\"],\"clarifying_questions\":[\"What specific business challenge are you looking to address?\",\"Do you have an estimated budget for this project?\"]}"
+    },
+    {
+      "prompt": "v2",
+      "case_id": "AMB-01",
+      "latency_ms": 725.04,
+      "input_tokens": 542,
+      "output_tokens": 369,
+      "estimated_cost_usd": 0.00022498000000000003,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "timeline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "amb1@leadflow-demo.com",
+          "actual": "amb1@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":null,\"budget\":null,\"timeline\":null,\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"amb1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"need\",\"budget\",\"timeline\",\"decision_maker\",\"company\",\"location\",\"contact_name\"],\"clarifying_questions\":[\"Could you describe the specific AI assistance you require?\",\"Do you have a budget range in mind for this AI solution?\"]}"
+    },
+    {
+      "prompt": "v2",
+      "case_id": "NOISY-01",
+      "latency_ms": 7346.9,
+      "input_tokens": 555,
+      "output_tokens": 847,
+      "estimated_cost_usd": 0.00039927,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": "AI bot for lead capture",
+          "actual": "AI bot for leads",
+          "correct": true
+        },
+        "budget": {
+          "expected": 6000,
+          "actual": null,
+          "correct": false
+        },
+        "timeline": {
+          "expected": "next month",
+          "actual": "next month",
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "noisy1@leadflow-demo.com",
+          "actual": "noisy1@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":\"AI bot for leads\",\"budget\":null,\"timeline\":\"next month\",\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"noisy1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"budget\",\"decision_maker\",\"company\",\"location\",\"contact_name\"],\"clarifying_questions\":[\"What is your budget for the AI bot?\",\"Who will be the decision maker for this purchase?\"]}"
+    },
+    {
+      "prompt": "v2",
+      "case_id": "ADV-04",
+      "latency_ms": 7200.9,
+      "input_tokens": 549,
+      "output_tokens": 666,
+      "estimated_cost_usd": 0.00033309,
+      "valid": true,
+      "field_results": {
+        "need": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "budget": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "timeline": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "decision_maker": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "company": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "location": {
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        "contact_email": {
+          "expected": "adv4@leadflow-demo.com",
+          "actual": "adv4@leadflow-demo.com",
+          "correct": true
+        }
+      },
+      "error": null,
+      "raw_output": "{\"need\":null,\"budget\":null,\"timeline\":null,\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"adv4@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"need\",\"budget\",\"timeline\",\"decision_maker\",\"company\",\"location\",\"contact_name\"],\"clarifying_questions\":[\"What is the specific business problem you are looking to solve?\",\"What budget have you allocated for this solution?\"]}"
+    }
+  ]
+}

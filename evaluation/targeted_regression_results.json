@@ -1,0 +1,98 @@
+[
+  {
+    "prompt": "v1-regression",
+    "case_id": "AMB-01",
+    "latency_ms": 1600.86,
+    "input_tokens": 623,
+    "output_tokens": 396,
+    "estimated_cost_usd": 0.00024847000000000004,
+    "valid": true,
+    "field_results": {
+      "need": {
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      "budget": {
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      "timeline": {
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      "decision_maker": {
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      "company": {
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      "location": {
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      "contact_email": {
+        "expected": "amb1@leadflow-demo.com",
+        "actual": "amb1@leadflow-demo.com",
+        "correct": true
+      }
+    },
+    "error": null,
+    "raw_output": "{\"need\":null,\"budget\":null,\"timeline\":null,\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"amb1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"need\",\"budget\",\"timeline\",\"decision_maker\",\"company\",\"location\",\"contact_name\"],\"clarifying_questions\":[\"What specific AI solution are you looking for?\",\"What budget have you allocated for this project?\"]}"
+  },
+  {
+    "prompt": "v1-regression",
+    "case_id": "NOISY-01",
+    "latency_ms": 1111.67,
+    "input_tokens": 636,
+    "output_tokens": 742,
+    "estimated_cost_usd": 0.00037524,
+    "valid": true,
+    "field_results": {
+      "need": {
+        "expected": "AI bot for lead capture",
+        "actual": "AI bot for leads",
+        "correct": true
+      },
+      "budget": {
+        "expected": 6000,
+        "actual": 6000.0,
+        "correct": true
+      },
+      "timeline": {
+        "expected": "next month",
+        "actual": "next month",
+        "correct": true
+      },
+      "decision_maker": {
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      "company": {
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      "location": {
+        "expected": null,
+        "actual": null,
+        "correct": true
+      },
+      "contact_email": {
+        "expected": "noisy1@leadflow-demo.com",
+        "actual": "noisy1@leadflow-demo.com",
+        "correct": true
+      }
+    },
+    "error": null,
+    "raw_output": "{\"need\":\"AI bot for leads\",\"budget\":6000,\"timeline\":\"next month\",\"decision_maker\":null,\"company\":null,\"location\":null,\"contact_name\":null,\"contact_email\":\"noisy1@leadflow-demo.com\",\"contact_phone\":null,\"missing_fields\":[\"decision_maker\",\"company\",\"location\",\"contact_name\"],\"clarifying_questions\":[\"Who will be the decision maker for this purchase?\",\"Could you provide the name of your company?\"]}"
+  }
+]

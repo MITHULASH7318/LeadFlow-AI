@@ -1,0 +1,17 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+groq
+tenacity
+email-validator
+httpx
+pytest
+pytest-cov
+pandas
+scikit-learn
+streamlit
+matplotlib
