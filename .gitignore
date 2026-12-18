@@ -52,3 +52,5 @@ dist/
 # Temporary files
 *.tmp
 *.bak
+backend/activate/
+backend/scripts/
