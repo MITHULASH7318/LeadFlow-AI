@@ -1,6 +1,5 @@
-
 from typing import Optional, Literal
-from pydantic import BaseModel, Field, EmailStr, ConfigDict
+from pydantic import BaseModel, Field, EmailStr, ConfigDict, field_validator
 
 
 class LeadInput(BaseModel):
@@ -30,6 +29,13 @@ class QualificationData(BaseModel):
         default_factory=list,
         max_length=2
     )
+
+    @field_validator("timeline", mode="before")
+    @classmethod
+    def normalize_timeline(cls, value):
+        if value is None:
+            return None
+        return str(value)
 
 
 class LeadScore(BaseModel):
